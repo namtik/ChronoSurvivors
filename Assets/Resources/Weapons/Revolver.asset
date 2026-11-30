@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cefa30557b7a77439695ad50e206392, type: 3}
+  m_Name: Revolver
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  WeaponID: 1
+  WeaponName: Desert Revolver
+  BaseDamage: 22
+  FireRate: 0.42
+  ProjectileSpeed: 16
+  ProjectileLifetime: 1.5
+  ProjectilesPerShot: 1
+  SpreadAngle: 12
+  AimJitter: 0
+  ProjectilePrefab: {fileID: 6654273143659598478, guid: f38877c2aad688a4b8ee3db33cb07417,
+    type: 3}
+  ProjectileSprite: {fileID: 21300000, guid: 4ca2e7ef50104f76b20ff5f618928572, type: 3}
+  ProjectileColor: {r: 1, g: 1, b: 1, a: 1}
+  HeldSprite: {fileID: 21300000, guid: 025e8d173ab149c4abc9178a31d62d7d, type: 3}
+  Icon: {fileID: 21300000, guid: 2129ffe1767d45a288f3f007ce28d452, type: 3}
+  HoldDistance: 0.15
+  FireSound: {fileID: 8300000, guid: 9c523e49a11947568292f9d934ee0c00, type: 3}
+  FireVolume: 0.55

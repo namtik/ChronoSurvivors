@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1dedaee0493442dbbf04da352a764ba, type: 3}
+  m_Name: Upgrade_Ability_Focus
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  DisplayName: 'Focus'
+  Description: 'Dead Eye damage +25% and enemies slow down further'
+  Icon: {fileID: 21300000, guid: 1582d3bb13df4a2a9325d4b179de439a, type: 3}
+  Type: 22
+  Value: 1
+  MaxLevel: 4
+  RequiredWeapon: {fileID: 0}
+  RequiredAbility: {fileID: 11400000, guid: 2c3f717355594e53946ffcd149767790, type: 2}

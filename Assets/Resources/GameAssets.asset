@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7b34de91b62a4bd4b53cfd633dbb15a7, type: 3}
+  m_Name: GameAssets
+  m_EditorClassIdentifier: Assembly-CSharp::GameAssets
+  UiFont: {fileID: 12800000, guid: ddb6ea08a5de4a6c823b8fe9f7f475ec, type: 3}
+  SmallFont: {fileID: 12800000, guid: 6890b387611a4f5491ba493a0571adbf, type: 3}
+  TitleFont: {fileID: 12800000, guid: 9e9d6210552d4711a569de9959c4b1bf, type: 3}
+  PanelTexture: {fileID: 2800000, guid: 46affa4d815f4d0e89559b522f732f1b, type: 3}
+  InlayTexture: {fileID: 2800000, guid: aaa627ab97e24a62a975f6f65061cd97, type: 3}
+  ButtonTexture: {fileID: 2800000, guid: 9aa85ca1e61245a2a3cd3841462a5c91, type: 3}
+  ButtonHoverTexture: {fileID: 2800000, guid: 0bf4c6949d2a4d02bcae73b7d266ab02, type: 3}
+  ButtonPressedTexture: {fileID: 2800000, guid: 4a20278c2ec740dab1c7476d9363df2c,
+    type: 3}
+  CardTexture: {fileID: 2800000, guid: 92c4288303e0492f9605208004dae23a, type: 3}
+  CardHoverTexture: {fileID: 2800000, guid: 9bc7a73973e34ef2a1aa82197da686f6, type: 3}
+  PanelBorder: 39
+  ButtonBorder: 21
+  CardBorder: 63
+  CrosshairTexture: {fileID: 2800000, guid: 6141a8146bf94a12af2ffb7e8a1dc629, type: 3}
+  HitSpark: {fileID: 21300000, guid: 6ebf111434954a7a9f3824288a9ac3ac, type: 3}
+  DeathSmoke: {fileID: 21300000, guid: b242c9fb08864c6c94b0e4c647b6e566, type: 3}
+  TimeStopRing: {fileID: 21300000, guid: 068c25a8c12b4a82b087e1bf8687ded4, type: 3}
+  LevelUpRing: {fileID: 21300000, guid: b5c8ec5cf9c342ae9a7d6de7870740cd, type: 3}
+  HitBurst: {fileID: 4286781952786880327, guid: 741af2fab6384434ba7bbb82dc011c3e,
+    type: 3}
+  DeathBurst: {fileID: 808591615817930940, guid: 53e3a45afd5d0234b8fa72a5bc77b1f6,
+    type: 3}
+  ExplosionBurst: {fileID: 6598184750935360400, guid: f8a099dcee94bb64db97cbe0c4b5d5f9,
+    type: 3}
+  LevelUpBurst: {fileID: 1154999050628402457, guid: 2c02c1eabcd846b4db143194b1c1aa97,
+    type: 3}
+  WatchFrames:
+  - {fileID: 1760445644, guid: 955be69a72864100a14d844c3582d2d7, type: 3}
+  - {fileID: 535393370, guid: 955be69a72864100a14d844c3582d2d7, type: 3}
+  - {fileID: -2032130592, guid: 955be69a72864100a14d844c3582d2d7, type: 3}
+  - {fileID: -236513930, guid: 955be69a72864100a14d844c3582d2d7, type: 3}
+  WatchLarge: {fileID: 21300000, guid: d2eb2383668d4fb8a027df829f27f006, type: 3}
+  DefaultFireSound: {fileID: 8300000, guid: fcd5c224046c47069cdbe2dfad670dd5, type: 3}
+  EnemyHit: {fileID: 8300000, guid: 39916ef8e6294558890dd3ef255babb3, type: 3}
+  EnemyDeath: {fileID: 8300000, guid: f52245c6848a437787d3752f2b0a1f17, type: 3}
+  PlayerHurt: {fileID: 8300000, guid: 42828b2ad69e41b5a667c73575dd4ee8, type: 3}
+  ExpPickup: {fileID: 8300000, guid: 7bd464d806e44682b38839040199cced, type: 3}
+  LevelUp: {fileID: 8300000, guid: f5b0ce5f67024e93aa61aa40da5f33ef, type: 3}
+  TimeStop: {fileID: 8300000, guid: 26f18246a3634a59b848521dde3b649a, type: 3}
+  TimeResume: {fileID: 8300000, guid: 218d2fbb3fb242a09606d8b84d8e40ab, type: 3}
+  GameOver: {fileID: 8300000, guid: 142d18887b1842bea984b9a0f5bede52, type: 3}
+  UiClick: {fileID: 8300000, guid: 218d2fbb3fb242a09606d8b84d8e40ab, type: 3}
+  GroundDecor:
+  - {fileID: 21300102, guid: 29c9cded5e558164aaf8c9bf08aa1510, type: 3}
+  - {fileID: 21300104, guid: 29c9cded5e558164aaf8c9bf08aa1510, type: 3}
+  - {fileID: 21300106, guid: 29c9cded5e558164aaf8c9bf08aa1510, type: 3}
+  - {fileID: 21300108, guid: 29c9cded5e558164aaf8c9bf08aa1510, type: 3}
+  - {fileID: 21300110, guid: 29c9cded5e558164aaf8c9bf08aa1510, type: 3}
+  - {fileID: 21300112, guid: 29c9cded5e558164aaf8c9bf08aa1510, type: 3}
+  - {fileID: 21300102, guid: 29c9cded5e558164aaf8c9bf08aa1510, type: 3}
+  - {fileID: 21300104, guid: 29c9cded5e558164aaf8c9bf08aa1510, type: 3}
+  - {fileID: 21300108, guid: 29c9cded5e558164aaf8c9bf08aa1510, type: 3}
+  - {fileID: 21300110, guid: 29c9cded5e558164aaf8c9bf08aa1510, type: 3}
+  - {fileID: 21300152, guid: 29c9cded5e558164aaf8c9bf08aa1510, type: 3}
+  - {fileID: 21300154, guid: 29c9cded5e558164aaf8c9bf08aa1510, type: 3}
+  - {fileID: 21300156, guid: 29c9cded5e558164aaf8c9bf08aa1510, type: 3}
+  - {fileID: 21300120, guid: 29c9cded5e558164aaf8c9bf08aa1510, type: 3}
+  - {fileID: 21300060, guid: 29c9cded5e558164aaf8c9bf08aa1510, type: 3}
+  - {fileID: 21300064, guid: 29c9cded5e558164aaf8c9bf08aa1510, type: 3}
+  - {fileID: 21300114, guid: 29c9cded5e558164aaf8c9bf08aa1510, type: 3}
+  - {fileID: 21300116, guid: 29c9cded5e558164aaf8c9bf08aa1510, type: 3}
+  - {fileID: 21300142, guid: 29c9cded5e558164aaf8c9bf08aa1510, type: 3}
+  DecorPerChunk: 7

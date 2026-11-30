@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2c8ccddacc3c47c1b1bcef49093644d1, type: 3}
+  m_Name: EcsViewConfig
+  m_EditorClassIdentifier: Assembly-CSharp::EcsViewConfig
+  EnemyRunFrames:
+  - {fileID: 1985565133, guid: c38348d0ddde422a888fb17016c5864e, type: 3}
+  - {fileID: 22962523, guid: c38348d0ddde422a888fb17016c5864e, type: 3}
+  - {fileID: -1739116319, guid: c38348d0ddde422a888fb17016c5864e, type: 3}
+  - {fileID: -279969673, guid: c38348d0ddde422a888fb17016c5864e, type: 3}
+  - {fileID: 1899271636, guid: c38348d0ddde422a888fb17016c5864e, type: 3}
+  - {fileID: 104047938, guid: c38348d0ddde422a888fb17016c5864e, type: 3}
+  EnemyAnimFps: 9
+  EnemySortingOrder: 0
+  EnemyDeathFrames:
+  - {fileID: 871654282, guid: c38348d0ddde422a888fb17016c5864e, type: 3}
+  - {fileID: 1156797212, guid: c38348d0ddde422a888fb17016c5864e, type: 3}
+  - {fileID: -570817882, guid: c38348d0ddde422a888fb17016c5864e, type: 3}
+  - {fileID: -1426247120, guid: c38348d0ddde422a888fb17016c5864e, type: 3}
+  EnemyDeathFrameTime: 0.11
+  EnemyCorpseHold: 0.5
+  EnemyCorpseFade: 0.4
+  GemSprite: {fileID: 21300000, guid: 1c415d5434674c8cab63cee8e9878b2b, type: 3}
+  GemSortingOrder: -1
+  TurretIdleFrames:
+  - {fileID: -1896748658, guid: 990c1abedc7f4b8e94a9243ddf73bc29, type: 3}
+  - {fileID: -101263080, guid: 990c1abedc7f4b8e94a9243ddf73bc29, type: 3}
+  - {fileID: 1627359394, guid: 990c1abedc7f4b8e94a9243ddf73bc29, type: 3}
+  - {fileID: 402176052, guid: 990c1abedc7f4b8e94a9243ddf73bc29, type: 3}
+  TurretAttackFrames:
+  - {fileID: -920325930, guid: 990c1abedc7f4b8e94a9243ddf73bc29, type: 3}
+  - {fileID: -1104953280, guid: 990c1abedc7f4b8e94a9243ddf73bc29, type: 3}
+  TurretDeathFrames:
+  - {fileID: 1889536232, guid: 990c1abedc7f4b8e94a9243ddf73bc29, type: 3}
+  - {fileID: 128399486, guid: 990c1abedc7f4b8e94a9243ddf73bc29, type: 3}
+  - {fileID: -1632736828, guid: 990c1abedc7f4b8e94a9243ddf73bc29, type: 3}
+  - {fileID: -374777518, guid: 990c1abedc7f4b8e94a9243ddf73bc29, type: 3}
+  - {fileID: 2009976049, guid: 990c1abedc7f4b8e94a9243ddf73bc29, type: 3}
+  - {fileID: 13302887, guid: 990c1abedc7f4b8e94a9243ddf73bc29, type: 3}
+  - {fileID: -1715229219, guid: 990c1abedc7f4b8e94a9243ddf73bc29, type: 3}
+  - {fileID: -289104565, guid: 990c1abedc7f4b8e94a9243ddf73bc29, type: 3}
+  TurretIdleFps: 6
+  EnemyBulletSprite: {fileID: 723599387, guid: 990c1abedc7f4b8e94a9243ddf73bc29, type: 3}
+  EnemyBulletScale: 1.6

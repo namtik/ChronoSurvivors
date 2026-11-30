@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1dedaee0493442dbbf04da352a764ba, type: 3}
+  m_Name: Upgrade_OrbitBlades
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  DisplayName: 'Orbit Blades'
+  Description: '+1 blade orbiting you (25 dmg/s each). Keeps spinning during Time Stop'
+  Icon: {fileID: 21300000, guid: 085ae80182d842faa85ac2247a9730bf, type: 3}
+  Type: 8
+  Value: 25
+  MaxLevel: 5
+  WorldSprite: {fileID: 21300000, guid: 1767386ea8294b8bacb4ef9f5790cfb4, type: 3}

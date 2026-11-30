@@ -1,0 +1,49 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Bb]uilds/
+/[Bb]uild/
+/GeneratedAssets/
+/Assets/SceneDependencyCache/
+/Assets/SceneDependencyCache.meta
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+
+# Python
+__pycache__/
+
+# Asset Store packages: license does not allow redistribution in a public repository
+/Assets/Cainos/
+/Assets/Cainos.meta
+/Assets/Art/Tiles/CainosGroundChunk.png
+/Assets/Art/Tiles/CainosGroundChunk.png.meta
+
+# Portfolio and documents (not part of the game source)
+/Docs/
+
+# OS and crash files
+.DS_Store
+Thumbs.db
+*.tmp
+*.pyc
+sysinfo.txt
+mono_crash.*
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/Assets/Plugins/Editor/JetBrains*
+*.pdb
+*.mdb
+*.opendb
+*.VC.db

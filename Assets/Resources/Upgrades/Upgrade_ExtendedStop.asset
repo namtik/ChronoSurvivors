@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1dedaee0493442dbbf04da352a764ba, type: 3}
+  m_Name: Upgrade_ExtendedStop
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  DisplayName: 'Extended Stop'
+  Description: 'Time Stop duration +0.5s'
+  Icon: {fileID: 21300000, guid: 703d8f1e692c45a3850a0b27b30ef572, type: 3}
+  Type: 7
+  Value: 0.5
+  MaxLevel: 4

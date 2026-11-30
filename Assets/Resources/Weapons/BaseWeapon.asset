@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cefa30557b7a77439695ad50e206392, type: 3}
+  m_Name: BaseWeapon
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  WeaponID: 0
+  WeaponName: Base Gun
+  BaseDamage: 10
+  FireRate: 0.25
+  ProjectileSpeed: 12
+  ProjectileLifetime: 2
+  ProjectilesPerShot: 1
+  SpreadAngle: 12
+  AimJitter: 0
+  ProjectilePrefab: {fileID: 7654180410505556695, guid: e593072c57a324740bd428df380fccb7,
+    type: 3}
+  ProjectileSprite: {fileID: 21300000, guid: 7222f9437c564cd487e83eacca75784e, type: 3}
+  ProjectileColor: {r: 1, g: 1, b: 1, a: 1}
+  HeldSprite: {fileID: 0}
+  Icon: {fileID: 21300000, guid: 23a94de0747844eaa091617f16dba843, type: 3}
+  HoldDistance: 0.45
+  FireSound: {fileID: 0}
+  FireVolume: 0.5

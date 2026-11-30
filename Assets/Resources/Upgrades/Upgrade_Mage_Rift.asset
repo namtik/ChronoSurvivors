@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1dedaee0493442dbbf04da352a764ba, type: 3}
+  m_Name: Upgrade_Mage_Rift
+  m_EditorClassIdentifier: Assembly-CSharp::UpgradeData
+  DisplayName: 'Temporal Rift'
+  Description: 'Bolts slow enemies for 0.8s'
+  Icon: {fileID: 21300000, guid: fd803f6626f545b294a49a174b2472ad, type: 3}
+  Type: 17
+  Value: 0.8
+  MaxLevel: 5
+  RequiredWeapon: {fileID: 11400000, guid: bb5f715e7d14fca40a49c9f5111dec59, type: 2}
+  RequiredAbility: {fileID: 0}

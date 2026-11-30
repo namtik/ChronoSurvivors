@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cefa30557b7a77439695ad50e206392, type: 3}
+  m_Name: SMG
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponData
+  WeaponID: 2
+  WeaponName: Teal SMG
+  BaseDamage: 6
+  FireRate: 0.09
+  ProjectileSpeed: 14
+  ProjectileLifetime: 1.2
+  ProjectilesPerShot: 1
+  SpreadAngle: 12
+  AimJitter: 7
+  ProjectilePrefab: {fileID: 474644671362453543, guid: 08f41331bafb6ee4b857ad03e8c1bddf,
+    type: 3}
+  ProjectileSprite: {fileID: 21300000, guid: 873cab0d1ef3420ab677bd4d771c54d4, type: 3}
+  ProjectileColor: {r: 1, g: 1, b: 1, a: 1}
+  HeldSprite: {fileID: 21300000, guid: 3cfd99eb0d3a42ed9ac08c7a8e4e4b8c, type: 3}
+  Icon: {fileID: 21300000, guid: 144d53933354436b98d0a1b31bcd9476, type: 3}
+  HoldDistance: 0.15
+  FireSound: {fileID: 8300000, guid: e6fb356a724c46ed96ddd0b20c0a4a82, type: 3}
+  FireVolume: 0.3

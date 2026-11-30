@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 421d68d833074e04b7bb4e76893d347d, type: 3}
+  m_Name: RapidMouse
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterData
+  DisplayName: Rapid Mouse
+  Description: 'Fragile and fast. Sprays a hail of small bullets.'
+  SortOrder: 2
+  IdleFrames:
+  - {fileID: 20756176, guid: 44019b27b9f64b8c91a0ed939ca05813, type: 3}
+  - {fileID: 1983612486, guid: 44019b27b9f64b8c91a0ed939ca05813, type: 3}
+  - {fileID: -281880580, guid: 44019b27b9f64b8c91a0ed939ca05813, type: 3}
+  - {fileID: -1741297814, guid: 44019b27b9f64b8c91a0ed939ca05813, type: 3}
+  RunFrames:
+  - {fileID: -2080026764, guid: 44019b27b9f64b8c91a0ed939ca05813, type: 3}
+  - {fileID: -217939998, guid: 44019b27b9f64b8c91a0ed939ca05813, type: 3}
+  - {fileID: 1779117656, guid: 44019b27b9f64b8c91a0ed939ca05813, type: 3}
+  - {fileID: 487333582, guid: 44019b27b9f64b8c91a0ed939ca05813, type: 3}
+  - {fileID: -2090300563, guid: 44019b27b9f64b8c91a0ed939ca05813, type: 3}
+  - {fileID: -194003973, guid: 44019b27b9f64b8c91a0ed939ca05813, type: 3}
+  AnimFps: 10
+  IdleFrameDurations:
+  - 0.18
+  - 0.18
+  - 0.18
+  - 0.18
+  RunFrameDurations:
+  - 0.1
+  - 0.1
+  - 0.1
+  - 0.1
+  - 0.1
+  - 0.1
+  HandOffset: {x: 0.35, y: -0.18}
+  HandOrbitRadius: 0.42
+  HandColor: {r: 0.502, g: 0.510, b: 0.545, a: 1}
+  HandOutline: {r: 0.129, g: 0.071, b: 0.165, a: 1}
+  MoveSpeed: 6.2
+  MaxHP: 70
+  StartingWeapon: {fileID: 11400000, guid: 612bfbd5a5f64bc6b3db2d2362cb565a, type: 2}
+  TimeAbility: {fileID: 11400000, guid: 81f91374623f439bb1707d92430de49e, type: 2}

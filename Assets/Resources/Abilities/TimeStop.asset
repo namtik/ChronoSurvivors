@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5ebab72ff22d4e819fd7c28bb9a5b802, type: 3}
+  m_Name: TimeStop
+  m_EditorClassIdentifier: Assembly-CSharp::TimeStopAbility
+  DisplayName: 'Time Stop'
+  Description: 'Freeze every enemy.'
+  Cost: 30
+  Duration: 3
+  WatchMode: 0
+  Tint: {r: 0.6, g: 0.8, b: 1, a: 1}
+  ShatterBonusPerLevel: 0.4
